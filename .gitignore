@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large datasets and generated intermediates
+data/**
+!data/
+!data/README.md
+!data/.gitkeep
+
+# Experiment outputs
+results/**
+!results/
+!results/.gitkeep
+figures/**
+!figures/
+!figures/.gitkeep
+
+# Logs and temporary files
+*.log
+tmp/
+output/
+
+# Model/cache artifacts
+*.joblib
+*.pkl
+*.pickle
+*.npz
+*.npy
